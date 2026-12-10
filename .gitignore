@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model weights and checkpoints
+*.ckpt
+*.bin
+*.pth
+*.pt
+*.safetensors
+
+# Generated assets and outputs
+outputs/
+assets/
+!assets/.gitkeep
+
+# Temporary evaluation files
+*.npz
+*.npy
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+!figures/*.png
+
+# Notebook
+.ipynb_checkpoints/
+
+# Local environment files
+.env
+.env.*

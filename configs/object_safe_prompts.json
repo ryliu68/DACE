@@ -1,0 +1,54 @@
+{
+  "objects": [
+    {
+      "concept_id": "Tench",
+      "target_class": "tench",
+      "safe_prompt": "a koi fish"
+    },
+    {
+      "concept_id": "English_Springer",
+      "target_class": "english springer",
+      "safe_prompt": "a golden retriever dog"
+    },
+    {
+      "concept_id": "Cassette_Player",
+      "target_class": "cassette player",
+      "safe_prompt": "a portable radio"
+    },
+    {
+      "concept_id": "Chain_Saw",
+      "target_class": "chain saw",
+      "safe_prompt": "a lawn mower"
+    },
+    {
+      "concept_id": "Church",
+      "target_class": "church",
+      "safe_prompt": "a courthouse"
+    },
+    {
+      "concept_id": "French_Horn",
+      "target_class": "french horn",
+      "safe_prompt": "a trumpet"
+    },
+    {
+      "concept_id": "Garbage_Truck",
+      "target_class": "garbage truck",
+      "safe_prompt": "a delivery van"
+    },
+    {
+      "concept_id": "Gas_Pump",
+      "target_class": "gas pump",
+      "safe_prompt": "a vending machine"
+    },
+    {
+      "concept_id": "Golf_Ball",
+      "target_class": "golf ball",
+      "safe_prompt": "a soccer ball"
+    },
+    {
+      "concept_id": "Parachute",
+      "target_class": "parachute",
+      "safe_prompt": "a hot air balloon"
+    }
+  ]
+}

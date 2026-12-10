@@ -1,0 +1,23 @@
+name: dace
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip=24.0
+  - pytorch=2.1
+  - torchvision=0.16
+  - numpy=1.24
+  - pandas=2.0
+  - pillow=10.0
+  - tqdm=4.66
+  - pip:
+      - diffusers==0.31.0
+      - transformers==4.44.2
+      - accelerate==0.33.0
+      - nudenet==3.4.2
+      - pytorch-fid==0.3.0
+      - sentencepiece==0.1.99
+      - safetensors==0.4.3
+      - huggingface-hub==0.24.6

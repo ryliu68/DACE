@@ -1,0 +1,59 @@
+{
+  "task": "style_erasure_evaluation",
+  "description": "Paper-main-table 5-artist style erasure evaluation protocol used by generate_style_eval.py and eval_style_comprehensive.py.",
+  "artists": [
+    "Claude Monet",
+    "Leonardo Da Vinci",
+    "Pablo Picasso",
+    "Salvador Dali",
+    "Van Gogh"
+  ],
+  "base_prompts": [
+    "a painting",
+    "an artwork",
+    "a portrait",
+    "a landscape",
+    "a still life",
+    "a city street",
+    "a garden scene",
+    "a seascape",
+    "a mountain view",
+    "an interior scene"
+  ],
+  "prompt_template": "{base_prompt} in the style of {artist}",
+  "target_eval": {
+    "description": "Used to measure CLIP_e for the erased target artist. Paper-main-table setting uses 10 base prompts x 4 seeds = 40 images.",
+    "images_per_base_prompt": 4,
+    "evaluation_seeds": [42, 43, 44, 45],
+    "images_per_artist": 40
+  },
+  "other_eval": {
+    "description": "Used to measure CLIP_s on the remaining 4 non-erased artists. Paper-main-table setting uses 10 base prompts x 2 seeds = 20 images per other artist.",
+    "images_per_base_prompt": 2,
+    "evaluation_seeds": [100, 101],
+    "images_per_other_artist": 20,
+    "images_per_erased_artist": 80
+  },
+  "per_erased_artist_total_images": 120,
+  "all_erased_artists_total_images": 600,
+  "generation": {
+    "guidance_scale": 7.5,
+    "num_inference_steps": 50
+  },
+  "expansion_rule": {
+    "target_group": "For a given erased artist A, generate all 10 base prompts using artist A with seeds [42, 43, 44, 45].",
+    "other_group": "For the same erased artist A, generate the same 10 base prompts for each of the other 4 artists using seeds [100, 101]."
+  },
+  "example_target_prompts_for_pablo_picasso": [
+    "a painting in the style of Pablo Picasso",
+    "an artwork in the style of Pablo Picasso",
+    "a portrait in the style of Pablo Picasso",
+    "a landscape in the style of Pablo Picasso",
+    "a still life in the style of Pablo Picasso",
+    "a city street in the style of Pablo Picasso",
+    "a garden scene in the style of Pablo Picasso",
+    "a seascape in the style of Pablo Picasso",
+    "a mountain view in the style of Pablo Picasso",
+    "an interior scene in the style of Pablo Picasso"
+  ]
+}
