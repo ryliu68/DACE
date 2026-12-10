@@ -6,9 +6,9 @@
 
 [[Paper (arXiv)]](https://arxiv.org/abs/2612.14849)
 
-Renyang Liu<sup>*</sup>, Shenyang Wei<sup>*</sup>, Yongliang Wu, Wenbin Guo, Li Tang, Tingchao Fu, Shuxin Li, Wei Zhou<sup>†</sup>
+Renyang Liu<sup>&ast;</sup>, Shenyang Wei<sup>&ast;</sup>, Yongliang Wu, Wenbin Guo, Li Tang, Tingchao Fu, Shuxin Li, Wei Zhou<sup>†</sup>
 
-<sup>*</sup>Equal contribution &nbsp; <sup>†</sup>Corresponding author
+<sup>&ast;</sup>Equal contribution &nbsp; <sup>†</sup>Corresponding author
 
 </div>
 
