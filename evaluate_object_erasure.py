@@ -393,7 +393,7 @@ def main():
         elif args.run_tag:
             run_suffix = args.run_tag
         else:
-            run_suffix = "historical_rank5_eta5p5_seed42"
+            run_suffix = "rank1_eta5p5_seed42"
         run_id = f"{target_class.replace(' ', '_')}_{run_suffix}"
         run_dir = os.path.join(args.output_root, run_id)
         os.makedirs(run_dir, exist_ok=True)

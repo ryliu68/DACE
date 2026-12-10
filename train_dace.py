@@ -22,7 +22,7 @@ OFFICIAL_DEFAULTS = {
         "lr_ffn": 2e-4,
         "beta_retain": 1.0,
         "gamma_preserve": 0.3,
-        "svd_rank": 5,
+        "svd_rank": 1,
         "svd_scale": 4.0,
         "esd_eta": 5.5,
         "use_uce_init": True,
@@ -140,7 +140,7 @@ def parse_args(argv=None):
     parser.add_argument("--device", type=str, default="cuda:0")
     parser.add_argument("--preserve_anchors", type=str, default="")
     parser.add_argument("--gamma_preserve", type=float, default=2.0)
-    parser.add_argument("--svd_rank", type=int, default=5)
+    parser.add_argument("--svd_rank", type=int, default=1)
     parser.add_argument("--svd_auto_select", action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument("--svd_scale", type=float, default=4.5)
     parser.add_argument("--esd_eta", type=float, default=3.5)
